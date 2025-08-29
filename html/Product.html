@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./../css/reset.css">
+    <link rel="stylesheet" href="./../css/header.css">
+    <link rel="stylesheet" href="./../css/Product.css">
+    <link rel="stylesheet" href="./../css/footer.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="h_menu">
+            <div class="h_menu_logo">
+                <img src="./../img/header/Menu_color.png" alt="">
+            </div>
+        </div>
+        <div class="h_menu_bg"></div>
+        <div class="h_menu_wrap">
+            <div class="h_side_menu">
+                <div class="h_s_menu_login">
+                    <p>
+                        <a href="./Login.html">로그인</a>
+                    </p>
+                    <p>
+                        <a href="">회원가입</a>
+                    </p>
+                </div>
+                <div class="h_s_menu_esc">
+                    <p>&times;</p>
+                </div>
+            </div>
+            <ul class="h_s_menu_wrap">
+                <li>
+                    <a href="./About.html">About</a>
+                </li>
+                <li>
+                    Shop
+                    <ul>
+                        <li><a href="./Product.html">베스트</a></li>
+                        <li><a href="">욕실</a></li>
+                        <li><a href="">주방</a></li>
+                        <li><a href="">식품</a></li>
+                        <li><a href="">반려동물</a></li>
+                        <li><a href="">선물세트</a></li>
+                        <li><a href="">전체보기</a></li>
+                    </ul>
+                </li>
+                <li>
+                    Community
+                    <ul>
+                        <li><a href="./Notice.html">공지사항</a></li>
+                        <li><a href="">자주묻는질문</a></li>
+                        <li><a href="">후기</a></li>
+                        <li><a href="">고객센터</a></li>
+                    </ul>
+                </li>
+                <li>
+                    Content
+                    <ul>
+                        <li><a href="">뉴스</a></li>
+                        <li><a href="">활동후기</a></li>
+                        <li><a href="">제로웨이스트 실천</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="">Offline Shop</a>
+                </li>
+            </ul>
+        </div>
+
+        <h1 class="h_logo">
+            <a href="./../index.html">
+                <img src="./../img/header/H_LOGO.png" alt="">
+            </a>
+        </h1>
+
+        <ul class="h_right_sec">
+            <li class="h_rs_login"><a href="./Login.html">로그인</a></li>
+            <li class="h_rs_sign"><a href="">회원가입</a></li>
+            <li class="h_rs_search">
+                <img src="./../img/header/Search_color.png" alt="">
+                <input class="h_search_input" type="text">
+            </li>
+            <li class="h_rs_cart">
+                <a href="">
+                    <img src="./../img/header/Shopping_cart_color.png" alt="">
+                </a>
+            </li>
+        </ul>
+    </header>
+
+    <main>
+        <section class="sec1_main_tit">
+            <article>
+                <h2>베스트</h2>
+            </article>
+        </section>
+
+        <section class="sec2_menu_wrap">
+            <article>
+                <ul>
+                    <li>베스트</li>
+                    <li>욕실</li>
+                    <li>주방</li>
+                    <li>식품</li>
+                    <li>반려동물</li>
+                    <li>선물세트</li>
+                    <li>전체보기</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="sec3_type_wrap">
+            <article>
+                <div class="main_select">
+                    <select name="" id="">
+                        <option value="" disabled selected>정렬순서</option>
+                        <option value="">등록순</option>
+                        <option value="">인기순</option>
+                        <option value="">낮은 가격순</option>
+                        <option value="">높은 가격순</option>
+                        <option value="">상품평 많은순</option>
+                        <option value="">이름순</option>
+                        <option value="">이름역순</option>
+                    </select>
+                </div>
+            </article>
+        </section>
+
+        <section class="sec4_prods_wrap">
+            <article>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_1"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]강화 소창와입스 3겹 10+2</a>
+                        </h4>
+                        <p>
+                            <a href="">2,600원<span class="price_ordi">3,000원</span></a>
+                        </p>
+                        <ul>
+                            <li class="best">BEST</li>
+                            <li class="sale">SALE</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 1</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_2"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]옥수수바디워시 1개 세트 1000ml</a>
+                        </h4>
+                        <p>
+                            <a href="">26,900원<span class="price_ordi"></span></a>
+                        </p>
+                        <ul>
+                            <li class="best">BEST</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 33</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_3"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]옥수수바디워시 2개 세트 2000ml</a>
+                        </h4>
+                        <p>
+                            <a href="">37,600원<span class="price_ordi">41,800원</span></a>
+                        </p>
+                        <ul>
+                            <li class="sale">SALE</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 139</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_4"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]옥수수바디워시 1000ml</a>
+                        </h4>
+                        <p>
+                            <a href="">14,900원<span class="price_ordi"></span></a>
+                        </p>
+                        <ul>
+                            <li class="new">NEW</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 7</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_5"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]옥수수바디워시 2개 2000ml</a>
+                        </h4>
+                        <p>
+                            <a href="">26,800원<span class="price_ordi">29,800원</span></a>
+                        </p>
+                        <ul>
+                            <li class="sale">SALE</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 2</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_6"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]옥수수바디워시 4개 4000ml</a>
+                        </h4>
+                        <p>
+                            <a href="">50,400원<span class="price_ordi">59,600원</span></a>
+                        </p>
+                        <ul>
+                            <li class="sale">SALE</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 0</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_7"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]옥수수바디워시 4개 세트 4000ml</a>
+                        </h4>
+                        <p>
+                            <a href="">60,800원<span class="price_ordi">71,600원</span></a>
+                        </p>
+                        <ul>
+                            <li class="sale">SALE</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 1</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_8"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]친환경 옥수수키트 선물세트</a>
+                        </h4>
+                        <p>
+                            <a href="">27,500원<span class="price_ordi">29,950원</span></a>
+                        </p>
+                        <ul>
+                            <li class="best">BEST</li>
+                            <li class="sale">SALE</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 12</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_9"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]가치있는 라이프 스타일 세트</a>
+                        </h4>
+                        <p>
+                            <a href="">83,000원<span class="price_ordi">92,150원</span></a>
+                        </p>
+                        <ul>
+                            <li class="sale">SALE</li>
+                            <li class="new">NEW</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 25</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_10"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]생활을 바꾸는 친환경 선물세트</a>
+                        </h4>
+                        <p>
+                            <a href="">115,000원<span class="price_ordi">127,200원</span></a>
+                        </p>
+                        <ul>
+                            <li class="best">BEST</li>
+                            <li class="sale">SALE</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 82</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_11"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]제로웨이스트 홈 선물세트</a>
+                        </h4>
+                        <p>
+                            <a href="">65,000원<span class="price_ordi">74,500원</span></a>
+                        </p>
+                        <ul>
+                            <li class="best">BEST</li>
+                            <li class="sale">SALE</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 127</a>
+                        </p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div>
+                        <a href="">
+                            <div class="prod_best_12"></div>
+                        </a>
+                    </div>
+                    <figcaption>
+                        <h4>
+                            <a href="">[제로샵]옥수수바디워시 전용 디스펜서</a>
+                        </h4>
+                        <p>
+                            <a href="">12,000원<span class="price_ordi"></span></a>
+                        </p>
+                        <ul>
+                            <li class="best">BEST</li>
+                        </ul>
+                        <p class="review">
+                            <a href="">리뷰 2</a>
+                        </p>
+                    </figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <section class="sec5_more_btn">
+            <article>
+                <div>더보기</div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer_wrap">
+            <div>
+                <ul>
+                    <li>
+                        <span class="bold">회사명</span>
+                        주식회사 제로샵
+                    </li>
+                    <li>
+                        <span class="bold">대표자</span>
+                        심하늘
+                    </li>
+                    <li>
+                        <span class="bold">주소</span>
+                        서울시 노원구 상계동 692
+                    </li>
+                    <li>
+                        <span class="bold">이메일</span>
+                        simsss00@naver.com
+                    </li>
+                    <li>
+                        <span class="bold">팩스</span>
+                        1234-1234-1234
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li>
+                        <span class="bold">사업자등록번호</span>
+                        123-12-12345
+                    </li>
+                    <li>
+                        <span class="bold">통신판매업신고</span>
+                        제2025-서울노원-1234호
+                    </li>
+                    <li>
+                        <span class="bold">개인정보보호책임자</span>
+                        심하늘
+                    </li>
+                    <li>
+                        <span class="bold">고객센터</span>
+                        02-123-1234
+                    </li>
+                    <li>
+                        <span class="bold">호스팅제공자</span>
+                        (주)하늘웹
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer_right_wrap">
+            <p><a href="">이용약관</a></p>
+            <p><a href="">개인정보처리방침</a></p>
+            <p><a href="">도매 전용 로고몰</a></p>
+        </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+
+    <script src="./../js/header.js"></script>
+
+</body>
+
+</html>
